@@ -1,10 +1,38 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-perfil-noche.svg"><img alt="Thomas Serrano Jácome, desarrollador en formación" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-perfil-dia.svg" width="41.53846%" align="top"></picture><a href="#ficha-campustech" title="Ir a la ficha de CampusTech Hub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-campustech-noche.svg"><img alt="Ir a la ficha de CampusTech Hub" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-campustech-dia.svg" width="12.69230%" align="top"></picture></a><a href="#ficha-acme" title="Ir a la ficha de Acme School"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-acme-noche.svg"><img alt="Ir a la ficha de Acme School" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-acme-dia.svg" width="11.53846%" align="top"></picture></a><a href="#ficha-cola" title="Ir a la ficha de Cola Virtual"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-cola-noche.svg"><img alt="Ir a la ficha de Cola Virtual" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-cola-dia.svg" width="11.53846%" align="top"></picture></a><a href="#ficha-matchup" title="Ir a la ficha de MatchUp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-matchup-noche.svg"><img alt="Ir a la ficha de MatchUp" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-matchup-dia.svg" width="22.69230%" align="top"></picture></a></p>
 
-[**Proyectos**](#proyectos-destacados) · [**Distrito**](#distrito-en-obras) · [**Cómo trabajo**](#cómo-trabajo) · [**Trayectoria**](#trayectoria) · [**Laboratorio**](#laboratorio) · [**Contacto**](#contacto)
-
-Soy estudiante de Desarrollo de Software en **Campuslands**, en Bucaramanga. Me gusta entender cómo funcionan las cosas por dentro y convertir lo que aprendo en proyectos útiles. Busco mi primera oportunidad como desarrollador junior en backend, datos o automatización.
+[**Sobre mí**](#sobre-mí) · [**Proyectos**](#proyectos-destacados) · [**Distrito**](#distrito-en-obras) · [**Trayectoria**](#trayectoria) · [**Laboratorio**](#laboratorio) · [**Contacto**](#contacto)
 
 [**Girar la maqueta en 3D**](https://github.com/ThomasSerranoJacome/ThomasSerranoJacome/blob/main/assets/ciudad.stl) · Toca un edificio para abrir su ficha. La altura refleja los commits y las ventanas encendidas señalan actividad en los últimos 30 días.
+
+## Sobre mí
+
+Soy **Thomas Serrano Jácome**. Estudio Desarrollo de Software en **Campuslands**, en Bucaramanga, Colombia. Me gusta entender cómo funcionan las cosas por dentro y aprender construyendo algo que pueda probar.
+
+<p><a href="#fuera-del-teclado"><img src="./assets/setup-thomas.svg" width="42.5%" align="top" alt="Toca a Thomas para conocer sus aficiones"></a><a href="#lo-que-estoy-aprendiendo"><img src="./assets/setup-aprendiendo.svg" width="27.59615%" align="top" alt="Monitor principal: lo que estoy aprendiendo"></a><a href="#mis-metas"><img src="./assets/setup-metas.svg" width="29.90384%" align="top" alt="Segundo monitor: mis metas"></a></p>
+
+Me gusta programar en mi cuarto a oscuras, con el PC y dos monitores. Toca al personaje para ver mis aficiones o elige un monitor para abrir lo que estoy aprendiendo y mis metas.
+
+### Fuera del teclado
+
+![Mis aficiones: ir al gym, jugar fútbol y las motos](./assets/fuera-del-teclado.svg)
+
+Me gusta ir al gym y jugar fútbol. También me apasionan las motos.
+
+### Cuaderno abierto
+
+<details>
+<summary><strong>Una pregunta con la que me gusta empezar</strong></summary>
+
+¿Qué tendría que pasar para que alguien pueda usar esto sin que yo se lo explique? Me ayuda a pensar en el recorrido completo, desde el primer clic hasta el resultado.
+
+</details>
+
+<details>
+<summary><strong>Un experimento que quiero probar</strong></summary>
+
+Conectar un formulario a n8n, validar los datos al recibirlos y enviar un resumen. La idea es entender qué pasa en cada paso y cómo recuperar el flujo si algo falla.
+
+</details>
 
 ## Proyectos destacados
 
@@ -74,6 +102,18 @@ Así creció **CampusTech Hub**. Toca una etapa para ver el cambio real en GitHu
 - **Compartir lo aprendido.** Valoro explicar mis decisiones, escuchar otras ideas y dejar pasos claros para que alguien más pueda retomar el trabajo.
 
 ## Trayectoria
+
+### Lo que estoy aprendiendo
+
+- **Backend.** Profundizo en Spring Boot, validación de entradas y documentación de APIs REST con Swagger.
+- **Datos.** Practico modelado relacional y consultas con SQL y PostgreSQL. También estoy aprendiendo a preparar el entorno con Docker Compose.
+- **Automatización.** Exploro cómo conectar formularios, APIs y webhooks con n8n.
+
+### Mis metas
+
+1. Construir APIs bien documentadas y con pruebas para los casos importantes.
+2. Completar una automatización útil de principio a fin que otra persona pueda entender y mantener.
+3. Conseguir mi primera oportunidad **junior** en un equipo donde pueda aportar y seguir aprendiendo.
 
 ![Ruta de aprendizaje desde Python y Java hasta SQL, Spring Boot y n8n](./assets/ruta-backend.svg)
 
