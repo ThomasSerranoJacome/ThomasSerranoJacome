@@ -1,6 +1,6 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-perfil-noche.svg"><img alt="Thomas Serrano Jácome, desarrollador en formación" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-perfil-dia.svg" width="41.53846%" align="top"></picture><a href="#ficha-campustech" title="Ir a la ficha de CampusTech Hub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-campustech-noche.svg"><img alt="Ir a la ficha de CampusTech Hub" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-campustech-dia.svg" width="12.69230%" align="top"></picture></a><a href="#ficha-acme" title="Ir a la ficha de Acme School"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-acme-noche.svg"><img alt="Ir a la ficha de Acme School" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-acme-dia.svg" width="11.53846%" align="top"></picture></a><a href="#ficha-cola" title="Ir a la ficha de Cola Virtual"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-cola-noche.svg"><img alt="Ir a la ficha de Cola Virtual" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-cola-dia.svg" width="11.53846%" align="top"></picture></a><a href="#ficha-matchup" title="Ir a la ficha de MatchUp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-matchup-noche.svg"><img alt="Ir a la ficha de MatchUp" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-matchup-dia.svg" width="22.69230%" align="top"></picture></a></p>
 
-[**Proyectos**](#proyectos-destacados) · [**Trayectoria**](#trayectoria) · [**Laboratorio**](#laboratorio) · [**Contacto**](#contacto)
+[**Proyectos**](#proyectos-destacados) · [**Distrito**](#distrito-en-obras) · [**Cómo trabajo**](#cómo-trabajo) · [**Trayectoria**](#trayectoria) · [**Laboratorio**](#laboratorio) · [**Contacto**](#contacto)
 
 Soy estudiante de Desarrollo de Software en **Campuslands**, en Bucaramanga. Me gusta entender cómo funcionan las cosas por dentro y convertir lo que aprendo en proyectos útiles. Busco mi primera oportunidad como desarrollador junior en backend, datos o automatización.
 
@@ -56,6 +56,23 @@ El navegador consulta `GET /api/workshops`. Spring Boot recibe los filtros, el s
 
 </details>
 
+## Distrito en obras
+
+Así creció **CampusTech Hub**. Toca una etapa para ver el cambio real en GitHub.
+
+<p><a href="https://github.com/ThomasSerranoJacome/CampusTech_hub/commit/2eecbf563fcae00bfdae1d0c498e97eafe04fa78"><img src="./assets/distrito-cimientos.svg" alt="Cimientos: base de Spring Boot" width="24.99%" align="top"></a><a href="https://github.com/ThomasSerranoJacome/CampusTech_hub/commit/d2a7a8e05e038486e97e5fc6b84cd1b5964db997"><img src="./assets/distrito-talleres.svg" alt="Talleres: servicio de creación" width="24.99%" align="top"></a><a href="https://github.com/ThomasSerranoJacome/CampusTech_hub/pull/2"><img src="./assets/distrito-integracion.svg" alt="Integración: pull request de talleres y mentorías" width="24.99%" align="top"></a><a href="https://github.com/ThomasSerranoJacome/CampusTech_hub/commit/f94b54faac3b2a1c933675e466edb4f09296c5d9"><img src="./assets/distrito-entorno.svg" alt="Entorno local: PostgreSQL con Docker Compose" width="24.99%" align="top"></a></p>
+
+1. **Cimientos.** Inicié el proyecto con la base de Spring Boot.
+2. **Talleres.** Implementé el servicio para crear talleres.
+3. **Integración.** Integré talleres y mentorías en la rama de desarrollo con el [pull request #2](https://github.com/ThomasSerranoJacome/CampusTech_hub/pull/2).
+4. **Entorno local.** El equipo incorporó PostgreSQL con Docker Compose y documentó cómo levantarlo.
+
+## Cómo trabajo
+
+- **Preguntar primero.** Prefiero aclarar qué necesita la persona que va a usar una herramienta antes de decidir cómo construirla.
+- **Probar con ejemplos.** Me gusta partir de un caso pequeño y luego pensar qué pasa con los datos incompletos, las fechas límite o los cambios de última hora.
+- **Compartir lo aprendido.** Valoro explicar mis decisiones, escuchar otras ideas y dejar pasos claros para que alguien más pueda retomar el trabajo.
+
 ## Trayectoria
 
 ![Ruta de aprendizaje desde Python y Java hasta SQL, Spring Boot y n8n](./assets/ruta-backend.svg)
@@ -82,6 +99,33 @@ El navegador consulta `GET /api/workshops`. Spring Boot recibe los filtros, el s
 
 [**Jugar Bug Hunt**](https://thomasserranojacome.github.io/PORTAFOLIO-WEB-THOMASSERRANO/#arcade) · [**Explorar la terminal interactiva**](https://thomasserranojacome.github.io/PORTAFOLIO-WEB-THOMASSERRANO/#terminal)
 
+### Reto de lógica · Agenda compartida
+
+![Agenda con una reserva de 10:00 a 11:30 y tres horarios propuestos](./assets/reto-agenda.svg)
+
+Una sala está ocupada de **10:00 a 11:30**. Un turno puede empezar justo cuando termina el anterior. ¿Cuál de estas reservas cabe?
+
+<details>
+<summary><strong>A · 10:45–11:15</strong></summary>
+
+Ese turno cae por completo dentro de la reserva existente.
+
+</details>
+
+<details>
+<summary><strong>B · 11:00–12:00</strong></summary>
+
+Se cruza con la reserva existente de 11:00 a 11:30.
+
+</details>
+
+<details>
+<summary><strong>C · 11:30–12:00</strong></summary>
+
+**Correcto.** La sala queda libre justo a las 11:30. Si dos turnos pueden tocarse en el borde, hay cruce solo cuando el inicio de cada uno es anterior al fin del otro.
+
+</details>
+
 ### Contribuciones en movimiento
 
 <picture>
@@ -91,4 +135,6 @@ El navegador consulta `GET /api/workshops`. Spring Boot recibe los filtros, el s
 
 ## Contacto
 
-Estoy abierto a oportunidades junior, colaboraciones y comentarios sobre mis proyectos. [**Escríbeme por correo**](mailto:thomasserranojacome@gmail.com) · [**Visita mi portafolio completo**](https://thomasserranojacome.github.io/PORTAFOLIO-WEB-THOMASSERRANO/)
+Estoy abierto a oportunidades junior, a colaborar y a recibir comentarios sobre mis proyectos.
+
+[**Conversemos sobre una vacante**](mailto:thomasserranojacome@gmail.com?subject=Oportunidad%20junior) · [**Propón una colaboración**](mailto:thomasserranojacome@gmail.com?subject=Colaboraci%C3%B3n) · [**Visita mi portafolio**](https://thomasserranojacome.github.io/PORTAFOLIO-WEB-THOMASSERRANO/)
