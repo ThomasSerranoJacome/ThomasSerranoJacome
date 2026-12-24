@@ -10,9 +10,9 @@
 
 Soy **Thomas Serrano Jácome**. Estudio Desarrollo de Software en **Campuslands**, en Bucaramanga, Colombia. Me gusta entender cómo funcionan las cosas por dentro y aprender construyendo algo que pueda probar.
 
-<p><a href="#fuera-del-teclado"><img src="./assets/setup-thomas.svg" width="42.5%" align="top" alt="Toca a Thomas para conocer sus aficiones"></a><a href="#lo-que-estoy-aprendiendo"><img src="./assets/setup-aprendiendo.svg" width="27.59615%" align="top" alt="Monitor principal: lo que estoy aprendiendo"></a><a href="#mis-metas"><img src="./assets/setup-metas.svg" width="29.90384%" align="top" alt="Segundo monitor: mis metas"></a></p>
+<p><a href="#fuera-del-teclado"><img src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/7067475dd9672eac79580359f6cd1b20b5f4bc26/assets/setup-thomas.svg" width="42.5%" align="top" alt="Toca a Thomas para conocer sus aficiones"></a><a href="https://thomasserranojacome.github.io/PORTAFOLIO-WEB-THOMASSERRANO/setup.html?monitor=aprendizaje"><img src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/7067475dd9672eac79580359f6cd1b20b5f4bc26/assets/setup-aprendiendo.svg" width="27.59615%" align="top" alt="Monitor principal: lo que estoy aprendiendo"></a><a href="https://thomasserranojacome.github.io/PORTAFOLIO-WEB-THOMASSERRANO/setup.html?monitor=metas"><img src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/7067475dd9672eac79580359f6cd1b20b5f4bc26/assets/setup-metas.svg" width="29.90384%" align="top" alt="Segundo monitor: mis metas"></a></p>
 
-Me gusta programar en mi cuarto a oscuras, con el PC y dos monitores. Toca al personaje para ver mis aficiones o elige un monitor para abrir lo que estoy aprendiendo y mis metas.
+Me gusta programar en mi cuarto a oscuras, con el PC y dos monitores. Toca al personaje para ver mis aficiones. Los monitores se iluminan antes de abrir lo que estoy aprendiendo o mis metas.
 
 ### Fuera del teclado
 
