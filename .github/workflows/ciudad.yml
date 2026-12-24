@@ -1,0 +1,43 @@
+name: Ciudad de código
+
+on:
+  schedule:
+    - cron: '41 12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ciudad.yml'
+      - 'assets/generar-ciudad.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ciudad-de-codigo
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Generar las escenas y el modelo 3D
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: node assets/generar-ciudad.mjs "$PROFILE_OWNER"
+      - name: Actualizar los recursos del perfil
+        shell: bash
+        run: |
+          git add -- assets/ciudad-dia.svg assets/ciudad-noche.svg assets/ciudad.stl
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Actualiza la ciudad de código'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
