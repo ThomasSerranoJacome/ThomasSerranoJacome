@@ -11,6 +11,13 @@ const featuredRepositories = [
   { slug: 'n8n-workflow', name: 'Cola Virtual' },
   { slug: 'MatchUp-Pagina-Web-', name: 'MatchUp' },
 ];
+const citySections = [
+  { name: 'perfil', left: 0, width: 432 },
+  { name: 'campustech', left: 432, width: 132 },
+  { name: 'acme', left: 564, width: 120 },
+  { name: 'cola', left: 684, width: 120 },
+  { name: 'matchup', left: 804, width: 236 },
+];
 const xml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;',
 })[char]);
@@ -106,6 +113,7 @@ export function renderCity(repos, now, scene) {
   const p = palettes[scene];
   const towers = layout(repos, now);
   const active = towers.filter((tower) => tower.active).length;
+  const activityDescription = active === 1 ? '1 edificio tiene' : `${active} edificios tienen`;
   const total = repos.reduce((sum, repo) => sum + repo.commits, 0);
   const sky = scene === 'noche'
     ? '<circle cx="878" cy="118" r="66" fill="#e4d1ff" opacity=".84"/><path d="M925 68a66 66 0 0 1-87 99 66 66 0 0 0 87-99Z" fill="#9c8dc9" opacity=".58"/>'
@@ -113,7 +121,7 @@ export function renderCity(repos, now, scene) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="415" viewBox="0 0 1040 415" role="img" aria-labelledby="titulo descripcion">
   <title id="titulo">Thomas Serrano Jácome · Ciudad de código</title>
-  <desc id="descripcion">${repos.length} edificios para los proyectos seleccionados: ${xml(repos.map(({ name }) => name).join(', '))}. La altura refleja los commits de la rama predeterminada, y ${active} edificios tienen actividad en los últimos ${recentDays} días.</desc>
+  <desc id="descripcion">${repos.length} edificios para los proyectos seleccionados: ${xml(repos.map(({ name }) => name).join(', '))}. La altura refleja los commits de la rama predeterminada, y ${activityDescription} actividad en los últimos ${recentDays} días.</desc>
   <defs>
     <clipPath id="border"><rect width="1040" height="415" rx="24"/></clipPath>
     <linearGradient id="sky" x1="0" x2="1" y2="1"><stop stop-color="${p.sky}"/><stop offset="1" stop-color="${p.horizon}"/></linearGradient>
@@ -151,6 +159,14 @@ export function renderCity(repos, now, scene) {
 </svg>\n`;
 }
 
+export function renderCitySections(fullScene) {
+  return citySections.map(({ name, left, width }) => ({
+    name,
+    svg: fullScene.replace('width="1040" height="415" viewBox="0 0 1040 415"',
+      `width="${width}" height="415" viewBox="${left} 0 ${width} 415"`),
+  }));
+}
+
 function cuboid(x, y, z, width, depth, height) {
   const vertices = [[0, 0, 0], [width, 0, 0], [width, depth, 0], [0, depth, 0],
     [0, 0, height], [width, 0, height], [width, depth, height], [0, depth, height]];
@@ -181,8 +197,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const now = Date.now();
   const folder = process.argv[3] ?? 'assets';
   await mkdir(folder, { recursive: true });
+  const images = Object.keys(palettes).flatMap((scene) => {
+    const full = renderCity(repos, now, scene);
+    return [
+      [`ciudad-${scene}.svg`, full],
+      ...renderCitySections(full).map(({ name, svg }) => [`ciudad-${name}-${scene}.svg`, svg]),
+    ];
+  });
   await Promise.all([
-    ...Object.keys(palettes).map((scene) => writeFile(join(folder, `ciudad-${scene}.svg`), renderCity(repos, now, scene))),
+    ...images.map(([name, svg]) => writeFile(join(folder, name), svg)),
     writeFile(join(folder, 'ciudad.stl'), renderModel(repos, now)),
   ]);
   console.log(`Ciudad generada con ${repos.length} proyectos seleccionados.`);
