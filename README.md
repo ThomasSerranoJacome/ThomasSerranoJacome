@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-noche.svg?v=seleccion">
-  <img alt="Thomas Serrano Jácome. Ciudad de código con CampusTech, Acme School, Cola Virtual y MatchUp." src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-dia.svg?v=seleccion" width="1040">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/refs/heads/main/assets/ciudad-noche.svg">
+  <img alt="Thomas Serrano Jácome. Ciudad de código con CampusTech, Acme School, Cola Virtual y MatchUp." src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/refs/heads/main/assets/ciudad-dia.svg" width="1040">
 </picture>
 
 [**Proyectos**](#proyectos-destacados) · [**Trayectoria**](#trayectoria) · [**Laboratorio**](#laboratorio) · [**Contacto**](#contacto)
