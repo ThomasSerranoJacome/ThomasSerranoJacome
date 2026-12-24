@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="246" viewBox="0 0 260 246" role="img" aria-labelledby="title desc">
+    <title id="title">Cimientos</title><desc id="desc">Etapa 1 de la construcción de CampusTech. Spring Boot.</desc>
+    <defs>
+      <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#17152d"/><stop offset="1" stop-color="#242043"/></linearGradient>
+      <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#baa7ff" stroke-opacity=".12"/></pattern>
+      <clipPath id="round"><rect x="3" y="1" width="254" height="244" rx="15"/></clipPath>
+      <style>
+        text{font-family:system-ui,'Segoe UI',sans-serif}.mono{font-family:'Cascadia Mono',Consolas,monospace}
+  @media(prefers-reduced-motion:reduce){.floor,.beacon,.scan,.crane-hook{animation:none!important}}
+        .floor{animation:subir 9s ease-in-out infinite both}.beacon{animation:baliza 2.4s ease-in-out infinite}
+        .crane-hook{animation:gancho 3.2s ease-in-out infinite alternate}
+        @keyframes subir{0%,6%{opacity:.12;transform:translateY(8px)}20%,89%{opacity:1;transform:translateY(0)}100%{opacity:.12;transform:translateY(8px)}}
+        @keyframes baliza{50%{opacity:.32}}@keyframes gancho{to{transform:translateY(7px)}}
+      </style>
+    </defs>
+    <g clip-path="url(#round)">
+      <rect x="3" y="1" width="254" height="244" fill="url(#sky)"/>
+      <rect x="3" y="1" width="254" height="244" fill="url(#grid)"/>
+      <text x="22" y="34" fill="#baa7ff" class="mono" font-size="13" letter-spacing="1.3">01 / 1 DIC</text>
+      <path d="M34 177l63-28 130 3-66 37Z" fill="#252546" stroke="#baa7ff" stroke-opacity=".42"/>
+      <path d="M34 177v7l127 12 66-37v-7l-66 37Z" fill="#1a1c32" stroke="#baa7ff" stroke-opacity=".33"/>
+      <g fill="none" stroke="#af9cde" stroke-width="1.4" stroke-dasharray="4 4" opacity=".66">
+    <path d="M60 179V88l40-18h105v91M60 88h105v91m0-91 40-18M100 70v91M60 132h105l40-18"/>
+  </g>
+      
+      
+      
+      <text x="22" y="217" font-size="22" font-weight="750" fill="#f7f3ff">Cimientos</text>
+      <text x="23" y="236" font-size="12.5" fill="#c8c1dd">Spring Boot</text>
+      <path d="M221 209h12m-5-5 5 5-5 5" fill="none" stroke="#baa7ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="3.5" y="1.5" width="253" height="243" rx="14.5" fill="none" stroke="#baa7ff" stroke-opacity=".52"/>
+  </svg>
