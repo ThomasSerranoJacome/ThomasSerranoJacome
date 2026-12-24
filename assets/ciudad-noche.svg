@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="415" viewBox="0 0 1040 415" role="img" aria-labelledby="titulo descripcion">
   <title id="titulo">Thomas Serrano Jácome · Ciudad de código</title>
-  <desc id="descripcion">4 edificios para los proyectos seleccionados: CampusTech, Acme School, Cola Virtual, MatchUp. La altura refleja los commits de la rama predeterminada, y 1 edificios tienen actividad en los últimos 30 días.</desc>
+  <desc id="descripcion">4 edificios para los proyectos seleccionados: CampusTech, Acme School, Cola Virtual, MatchUp. La altura refleja los commits de la rama predeterminada, y 1 edificio tiene actividad en los últimos 30 días.</desc>
   <defs>
     <clipPath id="border"><rect width="1040" height="415" rx="24"/></clipPath>
     <linearGradient id="sky" x1="0" x2="1" y2="1"><stop stop-color="#12122b"/><stop offset="1" stop-color="#153440"/></linearGradient>

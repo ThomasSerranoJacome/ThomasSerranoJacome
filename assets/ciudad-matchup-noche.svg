@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="415" viewBox="804 0 236 415" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Thomas Serrano Jácome · Ciudad de código</title>
+  <desc id="descripcion">4 edificios para los proyectos seleccionados: CampusTech, Acme School, Cola Virtual, MatchUp. La altura refleja los commits de la rama predeterminada, y 1 edificio tiene actividad en los últimos 30 días.</desc>
+  <defs>
+    <clipPath id="border"><rect width="1040" height="415" rx="24"/></clipPath>
+    <linearGradient id="sky" x1="0" x2="1" y2="1"><stop stop-color="#12122b"/><stop offset="1" stop-color="#153440"/></linearGradient>
+    <pattern id="lines" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#8497b8" stroke-opacity=".14"/></pattern>
+    <style>
+      text { font-family: system-ui, 'Segoe UI', sans-serif; }
+      .mono { font-family: Consolas, monospace; }
+      .windows { animation: brillar 5s ease-in-out infinite; }
+      .satellite { animation: orbitar 11s linear infinite; }
+      @keyframes brillar { 0%,100% { opacity:.64 } 49% { opacity:1 } }
+      @keyframes orbitar { 0%, 12% { transform:translate(0,0);opacity:0 } 19% { opacity:1 } 78% { opacity:1 } 96%,100% { transform:translate(237px,-31px);opacity:0 } }
+      @media (prefers-reduced-motion: reduce) { .windows,.satellite { animation:none; } .satellite { display:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#border)">
+    <rect width="1040" height="415" fill="url(#sky)"/>
+    <path d="M418 0H1040V415H373Z" fill="url(#lines)"/>
+    <circle cx="878" cy="118" r="66" fill="#e4d1ff" opacity=".84"/><path d="M925 68a66 66 0 0 1-87 99 66 66 0 0 0 87-99Z" fill="#9c8dc9" opacity=".58"/>
+    <path d="M408 272l103-52 53 20 97-79 75 28 36-21 75 67 71-11 122 57v108H408Z" fill="#665c9b" opacity=".22"/>
+    <path d="M419 336l525-54 96 57-565 52Z" fill="#1c223f" stroke="#8497b8" stroke-opacity=".32"/>
+    <path d="M444 361l541-56m-512 72 542-54m-518 63 542-52M480 330l77 52m-1-60 77 52m-1-60 77 52m-1-60 77 52m-1-60 77 52m-1-60 77 52" fill="none" stroke="#8497b8" opacity=".22"/>
+    <path d="M553 153L790 122" stroke="#8497b8" opacity=".32" stroke-dasharray="3 7"/>
+    <circle class="satellite" cx="553" cy="153" r="3.5" fill="#cdbbff"/>
+    <g><title>CampusTech · 60 commits · actividad reciente</title>
+    <path d="M450 177h77v167h-77Z" fill="#4e4489"/>
+    <path d="M527 177l30.03 -15.9159v167l-30.03 15.9159Z" fill="#312e60"/>
+    <path d="M450 177l30.03 -15.9159h77l-30.03 15.9159Z" fill="#a991ff"/>
+    <g class="windows" style="animation-delay:0s" fill="#8df4da"><rect x="463.09" y="188" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="188" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="188" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="202" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="202" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="202" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="216" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="216" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="216" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="230" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="230" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="230" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="244" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="244" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="244" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="258" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="258" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="258" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="272" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="272" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="272" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="286" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="286" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="286" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="300" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="300" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="300" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="314" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="314" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="314" width="10.01" height="5" rx="1.3"/><rect x="463.09" y="328" width="10.01" height="5" rx="1.3"/><rect x="483.11" y="328" width="10.01" height="5" rx="1.3"/><rect x="503.13" y="328" width="10.01" height="5" rx="1.3"/></g>
+    <text x="488.5" y="367" text-anchor="middle" fill="#fcf4ff" font-size="14" font-weight="700">CampusTech</text>
+  </g>
+    <g><title>Acme School · 28 commits</title>
+    <path d="M570 203.58947334241458h77v140.41052665758542h-77Z" fill="#4e4489"/>
+    <path d="M647 203.58947334241458l30.03 -15.9159v140.41052665758542l-30.03 15.9159Z" fill="#312e60"/>
+    <path d="M570 203.58947334241458l30.03 -15.9159h77l-30.03 15.9159Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="583.09" y="214.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="214.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="214.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="228.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="228.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="228.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="242.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="242.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="242.58947334241458" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="256.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="256.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="256.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="270.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="270.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="270.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="284.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="284.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="284.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="298.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="298.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="298.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="312.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="312.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="312.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="583.09" y="326.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="603.11" y="326.5894733424146" width="10.01" height="5" rx="1.3"/><rect x="623.13" y="326.5894733424146" width="10.01" height="5" rx="1.3"/></g>
+    <text x="608.5" y="367" text-anchor="middle" fill="#fcf4ff" font-size="14" font-weight="700">Acme School</text>
+  </g>
+    <g><title>Cola Virtual · 2 commits</title>
+    <path d="M690 284.71492053267156h77v59.285079467328444h-77Z" fill="#4e4489"/>
+    <path d="M767 284.71492053267156l30.03 -15.9159v59.285079467328444l-30.03 15.9159Z" fill="#312e60"/>
+    <path d="M690 284.71492053267156l30.03 -15.9159h77l-30.03 15.9159Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="703.09" y="295.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="723.11" y="295.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="743.13" y="295.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="703.09" y="309.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="723.11" y="309.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="743.13" y="309.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="703.09" y="323.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="723.11" y="323.71492053267156" width="10.01" height="5" rx="1.3"/><rect x="743.13" y="323.71492053267156" width="10.01" height="5" rx="1.3"/></g>
+    <text x="728.5" y="367" text-anchor="middle" fill="#fcf4ff" font-size="14" font-weight="700">Cola Virtual</text>
+  </g>
+    <g><title>MatchUp · 5 commits</title>
+    <path d="M810 259.9287950253149h77v84.07120497468512h-77Z" fill="#4e4489"/>
+    <path d="M887 259.9287950253149l30.03 -15.9159v84.07120497468512l-30.03 15.9159Z" fill="#312e60"/>
+    <path d="M810 259.9287950253149l30.03 -15.9159h77l-30.03 15.9159Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="823.09" y="270.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="843.11" y="270.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="863.13" y="270.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="823.09" y="284.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="843.11" y="284.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="863.13" y="284.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="823.09" y="298.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="843.11" y="298.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="863.13" y="298.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="823.09" y="312.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="843.11" y="312.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="863.13" y="312.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="823.09" y="326.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="843.11" y="326.9287950253149" width="10.01" height="5" rx="1.3"/><rect x="863.13" y="326.9287950253149" width="10.01" height="5" rx="1.3"/></g>
+    <text x="848.5" y="367" text-anchor="middle" fill="#fcf4ff" font-size="14" font-weight="700">MatchUp</text>
+  </g>
+    <text x="47" y="80" class="mono" font-weight="700" letter-spacing="2.8" font-size="17" fill="#cdbbff">CIUDAD DE CÓDIGO</text>
+    <text x="43" y="161" fill="#fcf4ff" font-size="77" font-weight="800" letter-spacing="-4">Thomas</text>
+    <text x="46" y="220" fill="#cdbbff" font-size="49" font-weight="760" letter-spacing="-2.3">Serrano Jácome</text>
+    <text x="48" y="266" fill="#fcf4ff" font-size="20" font-weight="650">Backend, datos y automatización</text>
+    <text x="48" y="294" fill="#bdc9df" font-size="17">Bucaramanga, Colombia</text>
+    <path d="M48 315h320" stroke="#8497b8" opacity=".45"/>
+    <text x="48" y="351" fill="#fcf4ff" font-size="20" font-weight="740">4 <tspan font-size="15" font-weight="450" fill="#bdc9df">proyectos</tspan></text>
+    <text x="219" y="351" fill="#fcf4ff" font-size="20" font-weight="740">95 <tspan font-size="15" font-weight="450" fill="#bdc9df">commits</tspan></text>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="414" rx="23.5" fill="none" stroke="#8497b8" stroke-opacity=".4"/>
+</svg>
