@@ -1,13 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/refs/heads/main/assets/ciudad-noche.svg">
-  <img alt="Thomas Serrano Jácome. Ciudad de código con CampusTech, Acme School, Cola Virtual y MatchUp." src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/refs/heads/main/assets/ciudad-dia.svg" width="1040">
-</picture>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-perfil-noche.svg"><img alt="Thomas Serrano Jácome, desarrollador en formación" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-perfil-dia.svg" width="41.53846%" align="top"></picture><a href="#ficha-campustech" title="Ir a la ficha de CampusTech Hub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-campustech-noche.svg"><img alt="Ir a la ficha de CampusTech Hub" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-campustech-dia.svg" width="12.69230%" align="top"></picture></a><a href="#ficha-acme" title="Ir a la ficha de Acme School"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-acme-noche.svg"><img alt="Ir a la ficha de Acme School" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-acme-dia.svg" width="11.53846%" align="top"></picture></a><a href="#ficha-cola" title="Ir a la ficha de Cola Virtual"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-cola-noche.svg"><img alt="Ir a la ficha de Cola Virtual" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-cola-dia.svg" width="11.53846%" align="top"></picture></a><a href="#ficha-matchup" title="Ir a la ficha de MatchUp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-matchup-noche.svg"><img alt="Ir a la ficha de MatchUp" src="https://raw.githubusercontent.com/ThomasSerranoJacome/ThomasSerranoJacome/main/assets/ciudad-matchup-dia.svg" width="22.69230%" align="top"></picture></a></p>
 
 [**Proyectos**](#proyectos-destacados) · [**Trayectoria**](#trayectoria) · [**Laboratorio**](#laboratorio) · [**Contacto**](#contacto)
 
 Soy estudiante de Desarrollo de Software en **Campuslands**, en Bucaramanga. Me gusta entender cómo funcionan las cosas por dentro y convertir lo que aprendo en proyectos útiles. Busco mi primera oportunidad como desarrollador junior en backend, datos o automatización.
 
-[**Girar la maqueta en 3D**](https://github.com/ThomasSerranoJacome/ThomasSerranoJacome/blob/main/assets/ciudad.stl) · En la ciudad, la altura refleja los commits y las ventanas encendidas señalan actividad en los últimos 30 días.
+[**Girar la maqueta en 3D**](https://github.com/ThomasSerranoJacome/ThomasSerranoJacome/blob/main/assets/ciudad.stl) · Toca un edificio para abrir su ficha. La altura refleja los commits y las ventanas encendidas señalan actividad en los últimos 30 días.
 
 ## Proyectos destacados
 
@@ -25,24 +22,24 @@ En la hackatón de Campuslands construimos una aplicación para organizar espaci
   <tbody>
     <tr>
       <td width="50%">
-        <a href="https://github.com/ThomasSerranoJacome/CampusTech_hub"><img width="438" src="./assets/ficha-campustech.svg" alt="CampusTech Hub · flujo del navegador a la base de datos"></a>
+        <a name="ficha-campustech"></a><a href="https://github.com/ThomasSerranoJacome/CampusTech_hub"><img width="438" src="./assets/ficha-campustech.svg" alt="CampusTech Hub · flujo del navegador a la base de datos"></a>
         <p>Gestión de talleres, mentorías e inscripciones. Desarrollé el módulo de talleres y documenté sus endpoints.</p>
         <a href="https://github.com/ThomasSerranoJacome/CampusTech_hub">Ver código</a> · <a href="https://github.com/ThomasSerranoJacome/CampusTech_hub/blob/main/docs/README-Thomas.md">Mi aporte</a>
       </td>
       <td width="50%">
-        <a href="https://github.com/ThomasSerranoJacome/ProyectoAcmeschool_JavaScript_Ca-izares_Serrano_Carvajal"><img width="438" src="./assets/ficha-acme.svg" alt="Acme School · usuarios y evaluaciones"></a>
+        <a name="ficha-acme"></a><a href="https://github.com/ThomasSerranoJacome/ProyectoAcmeschool_JavaScript_Ca-izares_Serrano_Carvajal"><img width="438" src="./assets/ficha-acme.svg" alt="Acme School · usuarios y evaluaciones"></a>
         <p>Plataforma educativa colaborativa para gestionar usuarios, exámenes y evaluaciones.</p>
         <a href="https://github.com/ThomasSerranoJacome/ProyectoAcmeschool_JavaScript_Ca-izares_Serrano_Carvajal">Ver código</a> · JavaScript y Web Components
       </td>
     </tr>
     <tr>
       <td width="50%">
-        <a href="https://github.com/ThomasSerranoJacome/n8n-workflow"><img width="438" src="./assets/ficha-cola.svg" alt="Cola Virtual · etapas de un turno"></a>
+        <a name="ficha-cola"></a><a href="https://github.com/ThomasSerranoJacome/n8n-workflow"><img width="438" src="./assets/ficha-cola.svg" alt="Cola Virtual · etapas de un turno"></a>
         <p>Registro y seguimiento de turnos con panel de administración y un flujo exportado de n8n.</p>
         <a href="https://github.com/ThomasSerranoJacome/n8n-workflow">Ver código</a> · JavaScript y n8n
       </td>
       <td width="50%">
-        <a href="https://github.com/ThomasSerranoJacome/MatchUp-Pagina-Web-"><img width="438" src="./assets/ficha-matchup.svg" alt="MatchUp · catálogo de camisetas de fútbol"></a>
+        <a name="ficha-matchup"></a><a href="https://github.com/ThomasSerranoJacome/MatchUp-Pagina-Web-"><img width="438" src="./assets/ficha-matchup.svg" alt="MatchUp · catálogo de camisetas de fútbol"></a>
         <p>Catálogo de camisetas de fútbol con diseño adaptable a móvil y escritorio.</p>
         <a href="https://github.com/ThomasSerranoJacome/MatchUp-Pagina-Web-">Ver código</a> · HTML y CSS
       </td>
