@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="415" viewBox="0 0 1040 415" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Thomas Serrano Jácome · Ciudad de código</title>
+  <desc id="descripcion">18 edificios para 18 repositorios públicos. La altura refleja los commits de la rama predeterminada, y 2 edificios tienen actividad en los últimos 30 días.</desc>
+  <defs>
+    <clipPath id="border"><rect width="1040" height="415" rx="24"/></clipPath>
+    <linearGradient id="sky" x1="0" x2="1" y2="1"><stop stop-color="#12122b"/><stop offset="1" stop-color="#153440"/></linearGradient>
+    <pattern id="lines" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#8497b8" stroke-opacity=".14"/></pattern>
+    <style>
+      text { font-family: system-ui, 'Segoe UI', sans-serif; }
+      .mono { font-family: Consolas, monospace; }
+      .windows { animation: brillar 5s ease-in-out infinite; }
+      .satellite { animation: orbitar 11s linear infinite; }
+      @keyframes brillar { 0%,100% { opacity:.64 } 49% { opacity:1 } }
+      @keyframes orbitar { 0%, 12% { transform:translate(0,0);opacity:0 } 19% { opacity:1 } 78% { opacity:1 } 96%,100% { transform:translate(237px,-31px);opacity:0 } }
+      @media (prefers-reduced-motion: reduce) { .windows,.satellite { animation:none; } .satellite { display:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#border)">
+    <rect width="1040" height="415" fill="url(#sky)"/>
+    <path d="M418 0H1040V415H373Z" fill="url(#lines)"/>
+    <circle cx="878" cy="118" r="66" fill="#e4d1ff" opacity=".84"/><path d="M925 68a66 66 0 0 1-87 99 66 66 0 0 0 87-99Z" fill="#9c8dc9" opacity=".58"/>
+    <path d="M408 272l103-52 53 20 97-79 75 28 36-21 75 67 71-11 122 57v108H408Z" fill="#665c9b" opacity=".22"/>
+    <path d="M419 336l525-54 96 57-565 52Z" fill="#1c223f" stroke="#8497b8" stroke-opacity=".32"/>
+    <path d="M444 361l541-56m-512 72 542-54m-518 63 542-52M480 330l77 52m-1-60 77 52m-1-60 77 52m-1-60 77 52m-1-60 77 52m-1-60 77 52" fill="none" stroke="#8497b8" opacity=".22"/>
+    <path d="M553 153L790 122" stroke="#8497b8" opacity=".32" stroke-dasharray="3 7"/>
+    <circle class="satellite" cx="553" cy="153" r="3.5" fill="#cdbbff"/>
+    <g><title>PORTAFOLIO-WEB-THOMASSERRANO · 62 commits · actividad reciente</title>
+    <path d="M444 159h33v159h-33Z" fill="#4e4489"/>
+    <path d="M477 159l11.879999999999999 -6.2964v159l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M444 159l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#a991ff"/>
+    <g class="windows" style="animation-delay:0s" fill="#8df4da"><rect x="450.27" y="168" width="5.61" height="4" rx="1"/><rect x="462.81" y="168" width="5.61" height="4" rx="1"/><rect x="450.27" y="180" width="5.61" height="4" rx="1"/><rect x="462.81" y="180" width="5.61" height="4" rx="1"/><rect x="450.27" y="192" width="5.61" height="4" rx="1"/><rect x="462.81" y="192" width="5.61" height="4" rx="1"/><rect x="450.27" y="204" width="5.61" height="4" rx="1"/><rect x="462.81" y="204" width="5.61" height="4" rx="1"/><rect x="450.27" y="216" width="5.61" height="4" rx="1"/><rect x="462.81" y="216" width="5.61" height="4" rx="1"/><rect x="450.27" y="228" width="5.61" height="4" rx="1"/><rect x="462.81" y="228" width="5.61" height="4" rx="1"/><rect x="450.27" y="240" width="5.61" height="4" rx="1"/><rect x="462.81" y="240" width="5.61" height="4" rx="1"/><rect x="450.27" y="252" width="5.61" height="4" rx="1"/><rect x="462.81" y="252" width="5.61" height="4" rx="1"/><rect x="450.27" y="264" width="5.61" height="4" rx="1"/><rect x="462.81" y="264" width="5.61" height="4" rx="1"/><rect x="450.27" y="276" width="5.61" height="4" rx="1"/><rect x="462.81" y="276" width="5.61" height="4" rx="1"/><rect x="450.27" y="288" width="5.61" height="4" rx="1"/><rect x="462.81" y="288" width="5.61" height="4" rx="1"/><rect x="450.27" y="300" width="5.61" height="4" rx="1"/><rect x="462.81" y="300" width="5.61" height="4" rx="1"/><rect x="450.27" y="312" width="5.61" height="4" rx="1"/><rect x="462.81" y="312" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>CampusTech_hub · 60 commits · actividad reciente</title>
+    <path d="M494 160.13684111063472h33v157.86315888936528h-33Z" fill="#4e4489"/>
+    <path d="M527 160.13684111063472l11.879999999999999 -6.2964v157.86315888936528l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M494 160.13684111063472l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#a991ff"/>
+    <g class="windows" style="animation-delay:-0.59s" fill="#8df4da"><rect x="500.27" y="169.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="169.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="181.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="181.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="193.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="193.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="205.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="205.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="217.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="217.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="229.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="229.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="241.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="241.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="253.13684111063472" width="5.61" height="4" rx="1"/><rect x="512.81" y="253.13684111063472" width="5.61" height="4" rx="1"/><rect x="500.27" y="265.1368411106347" width="5.61" height="4" rx="1"/><rect x="512.81" y="265.1368411106347" width="5.61" height="4" rx="1"/><rect x="500.27" y="277.1368411106347" width="5.61" height="4" rx="1"/><rect x="512.81" y="277.1368411106347" width="5.61" height="4" rx="1"/><rect x="500.27" y="289.1368411106347" width="5.61" height="4" rx="1"/><rect x="512.81" y="289.1368411106347" width="5.61" height="4" rx="1"/><rect x="500.27" y="301.1368411106347" width="5.61" height="4" rx="1"/><rect x="512.81" y="301.1368411106347" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>DiarioDeViaje · 50 commits</title>
+    <path d="M544 166.44632499611762h33v151.55367500388238h-33Z" fill="#4e4489"/>
+    <path d="M577 166.44632499611762l11.879999999999999 -6.2964v151.55367500388238l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M544 166.44632499611762l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="550.27" y="175.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="175.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="187.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="187.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="199.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="199.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="211.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="211.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="223.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="223.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="235.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="235.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="247.44632499611762" width="5.61" height="4" rx="1"/><rect x="562.81" y="247.44632499611762" width="5.61" height="4" rx="1"/><rect x="550.27" y="259.4463249961176" width="5.61" height="4" rx="1"/><rect x="562.81" y="259.4463249961176" width="5.61" height="4" rx="1"/><rect x="550.27" y="271.4463249961176" width="5.61" height="4" rx="1"/><rect x="562.81" y="271.4463249961176" width="5.61" height="4" rx="1"/><rect x="550.27" y="283.4463249961176" width="5.61" height="4" rx="1"/><rect x="562.81" y="283.4463249961176" width="5.61" height="4" rx="1"/><rect x="550.27" y="295.4463249961176" width="5.61" height="4" rx="1"/><rect x="562.81" y="295.4463249961176" width="5.61" height="4" rx="1"/><rect x="550.27" y="307.4463249961176" width="5.61" height="4" rx="1"/><rect x="562.81" y="307.4463249961176" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>ProyectoAcmeschool_JavaScript_Ca-izares_Serrano_Carvajal · 28 commits</title>
+    <path d="M594 186.3398009853745h33v131.6601990146255h-33Z" fill="#4e4489"/>
+    <path d="M627 186.3398009853745l11.879999999999999 -6.2964v131.6601990146255l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M594 186.3398009853745l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="600.27" y="195.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="195.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="207.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="207.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="219.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="219.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="231.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="231.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="243.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="243.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="255.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="255.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="267.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="267.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="279.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="279.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="291.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="291.3398009853745" width="5.61" height="4" rx="1"/><rect x="600.27" y="303.3398009853745" width="5.61" height="4" rx="1"/><rect x="612.81" y="303.3398009853745" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>Pagina-Web-with-JS · 12 commits</title>
+    <path d="M644 214.61370292789383h33v103.38629707210616h-33Z" fill="#4e4489"/>
+    <path d="M677 214.61370292789383l11.879999999999999 -6.2964v103.38629707210616l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M644 214.61370292789383l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="650.27" y="223.61370292789383" width="5.61" height="4" rx="1"/><rect x="662.81" y="223.61370292789383" width="5.61" height="4" rx="1"/><rect x="650.27" y="235.61370292789383" width="5.61" height="4" rx="1"/><rect x="662.81" y="235.61370292789383" width="5.61" height="4" rx="1"/><rect x="650.27" y="247.61370292789383" width="5.61" height="4" rx="1"/><rect x="662.81" y="247.61370292789383" width="5.61" height="4" rx="1"/><rect x="650.27" y="259.6137029278938" width="5.61" height="4" rx="1"/><rect x="662.81" y="259.6137029278938" width="5.61" height="4" rx="1"/><rect x="650.27" y="271.6137029278938" width="5.61" height="4" rx="1"/><rect x="662.81" y="271.6137029278938" width="5.61" height="4" rx="1"/><rect x="650.27" y="283.6137029278938" width="5.61" height="4" rx="1"/><rect x="662.81" y="283.6137029278938" width="5.61" height="4" rx="1"/><rect x="650.27" y="295.6137029278938" width="5.61" height="4" rx="1"/><rect x="662.81" y="295.6137029278938" width="5.61" height="4" rx="1"/><rect x="650.27" y="307.6137029278938" width="5.61" height="4" rx="1"/><rect x="662.81" y="307.6137029278938" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>JavaPractica25 · 7 commits</title>
+    <path d="M694 231.72252168114375h33v86.27747831885627h-33Z" fill="#4e4489"/>
+    <path d="M727 231.72252168114375l11.879999999999999 -6.2964v86.27747831885627l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M694 231.72252168114375l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="700.27" y="240.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="240.72252168114375" width="5.61" height="4" rx="1"/><rect x="700.27" y="252.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="252.72252168114375" width="5.61" height="4" rx="1"/><rect x="700.27" y="264.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="264.72252168114375" width="5.61" height="4" rx="1"/><rect x="700.27" y="276.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="276.72252168114375" width="5.61" height="4" rx="1"/><rect x="700.27" y="288.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="288.72252168114375" width="5.61" height="4" rx="1"/><rect x="700.27" y="300.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="300.72252168114375" width="5.61" height="4" rx="1"/><rect x="700.27" y="312.72252168114375" width="5.61" height="4" rx="1"/><rect x="712.81" y="312.72252168114375" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>Avance-Portafolio · 5 commits</title>
+    <path d="M744 241.86015546611634h33v76.13984453388366h-33Z" fill="#4e4489"/>
+    <path d="M777 241.86015546611634l11.879999999999999 -6.2964v76.13984453388366l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M744 241.86015546611634l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="750.27" y="250.86015546611634" width="5.61" height="4" rx="1"/><rect x="762.81" y="250.86015546611634" width="5.61" height="4" rx="1"/><rect x="750.27" y="262.86015546611634" width="5.61" height="4" rx="1"/><rect x="762.81" y="262.86015546611634" width="5.61" height="4" rx="1"/><rect x="750.27" y="274.86015546611634" width="5.61" height="4" rx="1"/><rect x="762.81" y="274.86015546611634" width="5.61" height="4" rx="1"/><rect x="750.27" y="286.86015546611634" width="5.61" height="4" rx="1"/><rect x="762.81" y="286.86015546611634" width="5.61" height="4" rx="1"/><rect x="750.27" y="298.86015546611634" width="5.61" height="4" rx="1"/><rect x="762.81" y="298.86015546611634" width="5.61" height="4" rx="1"/><rect x="750.27" y="310.86015546611634" width="5.61" height="4" rx="1"/><rect x="762.81" y="310.86015546611634" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>MatchUp-Pagina-Web- · 5 commits</title>
+    <path d="M794 241.86015546611634h33v76.13984453388366h-33Z" fill="#4e4489"/>
+    <path d="M827 241.86015546611634l11.879999999999999 -6.2964v76.13984453388366l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M794 241.86015546611634l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="800.27" y="250.86015546611634" width="5.61" height="4" rx="1"/><rect x="812.81" y="250.86015546611634" width="5.61" height="4" rx="1"/><rect x="800.27" y="262.86015546611634" width="5.61" height="4" rx="1"/><rect x="812.81" y="262.86015546611634" width="5.61" height="4" rx="1"/><rect x="800.27" y="274.86015546611634" width="5.61" height="4" rx="1"/><rect x="812.81" y="274.86015546611634" width="5.61" height="4" rx="1"/><rect x="800.27" y="286.86015546611634" width="5.61" height="4" rx="1"/><rect x="812.81" y="286.86015546611634" width="5.61" height="4" rx="1"/><rect x="800.27" y="298.86015546611634" width="5.61" height="4" rx="1"/><rect x="812.81" y="298.86015546611634" width="5.61" height="4" rx="1"/><rect x="800.27" y="310.86015546611634" width="5.61" height="4" rx="1"/><rect x="812.81" y="310.86015546611634" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>POKEMON-WEB · 4 commits</title>
+    <path d="M844 248.2849881229827h33v69.7150118770173h-33Z" fill="#4e4489"/>
+    <path d="M877 248.2849881229827l11.879999999999999 -6.2964v69.7150118770173l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M844 248.2849881229827l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="850.27" y="257.28498812298267" width="5.61" height="4" rx="1"/><rect x="862.81" y="257.28498812298267" width="5.61" height="4" rx="1"/><rect x="850.27" y="269.28498812298267" width="5.61" height="4" rx="1"/><rect x="862.81" y="269.28498812298267" width="5.61" height="4" rx="1"/><rect x="850.27" y="281.28498812298267" width="5.61" height="4" rx="1"/><rect x="862.81" y="281.28498812298267" width="5.61" height="4" rx="1"/><rect x="850.27" y="293.28498812298267" width="5.61" height="4" rx="1"/><rect x="862.81" y="293.28498812298267" width="5.61" height="4" rx="1"/><rect x="850.27" y="305.28498812298267" width="5.61" height="4" rx="1"/><rect x="862.81" y="305.28498812298267" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>HOJA-DE-VIDA-FORMATO-CAMPUS · 2 commits</title>
+    <path d="M461 301.28598157240174h33v51.71401842759824h-33Z" fill="#4e4489"/>
+    <path d="M494 301.28598157240174l11.879999999999999 -6.2964v51.71401842759824l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M461 301.28598157240174l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="467.27" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="479.81" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="467.27" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="479.81" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="467.27" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="479.81" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="467.27" y="346.28598157240174" width="5.61" height="4" rx="1"/><rect x="479.81" y="346.28598157240174" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>HOJA-DE-VIDA-PERSONAL · 2 commits</title>
+    <path d="M511 301.28598157240174h33v51.71401842759824h-33Z" fill="#4e4489"/>
+    <path d="M544 301.28598157240174l11.879999999999999 -6.2964v51.71401842759824l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M511 301.28598157240174l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="517.27" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="529.81" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="517.27" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="529.81" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="517.27" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="529.81" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="517.27" y="346.28598157240174" width="5.61" height="4" rx="1"/><rect x="529.81" y="346.28598157240174" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>n8n-workflow · 2 commits</title>
+    <path d="M561 301.28598157240174h33v51.71401842759824h-33Z" fill="#4e4489"/>
+    <path d="M594 301.28598157240174l11.879999999999999 -6.2964v51.71401842759824l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M561 301.28598157240174l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="567.27" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="579.81" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="567.27" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="579.81" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="567.27" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="579.81" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="567.27" y="346.28598157240174" width="5.61" height="4" rx="1"/><rect x="579.81" y="346.28598157240174" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>PORTAFOLIO-VIRTUAL-THOMAS-SERRANO-JACOME- · 2 commits</title>
+    <path d="M611 301.28598157240174h33v51.71401842759824h-33Z" fill="#4e4489"/>
+    <path d="M644 301.28598157240174l11.879999999999999 -6.2964v51.71401842759824l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M611 301.28598157240174l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="617.27" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="629.81" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="617.27" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="629.81" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="617.27" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="629.81" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="617.27" y="346.28598157240174" width="5.61" height="4" rx="1"/><rect x="629.81" y="346.28598157240174" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>TALLER-MYSQL2 · 2 commits</title>
+    <path d="M661 301.28598157240174h33v51.71401842759824h-33Z" fill="#4e4489"/>
+    <path d="M694 301.28598157240174l11.879999999999999 -6.2964v51.71401842759824l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M661 301.28598157240174l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="667.27" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="679.81" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="667.27" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="679.81" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="667.27" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="679.81" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="667.27" y="346.28598157240174" width="5.61" height="4" rx="1"/><rect x="679.81" y="346.28598157240174" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>Video-presentacion · 2 commits</title>
+    <path d="M711 301.28598157240174h33v51.71401842759824h-33Z" fill="#4e4489"/>
+    <path d="M744 301.28598157240174l11.879999999999999 -6.2964v51.71401842759824l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M711 301.28598157240174l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"><rect x="717.27" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="729.81" y="310.28598157240174" width="5.61" height="4" rx="1"/><rect x="717.27" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="729.81" y="322.28598157240174" width="5.61" height="4" rx="1"/><rect x="717.27" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="729.81" y="334.28598157240174" width="5.61" height="4" rx="1"/><rect x="717.27" y="346.28598157240174" width="5.61" height="4" rx="1"/><rect x="729.81" y="346.28598157240174" width="5.61" height="4" rx="1"/></g>
+  </g>
+    <g><title>git_bash_ejercicio · 0 commits</title>
+    <path d="M761 340h33v13h-33Z" fill="#4e4489"/>
+    <path d="M794 340l11.879999999999999 -6.2964v13l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M761 340l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"></g>
+  </g>
+    <g><title>TALLER-MYSQL1 · 0 commits</title>
+    <path d="M811 340h33v13h-33Z" fill="#4e4489"/>
+    <path d="M844 340l11.879999999999999 -6.2964v13l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M811 340l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"></g>
+  </g>
+    <g><title>ThomasSerranoJava · 0 commits</title>
+    <path d="M861 340h33v13h-33Z" fill="#4e4489"/>
+    <path d="M894 340l11.879999999999999 -6.2964v13l-11.879999999999999 6.2964Z" fill="#312e60"/>
+    <path d="M861 340l11.879999999999999 -6.2964h33l-11.879999999999999 6.2964Z" fill="#8275c2"/>
+    <g  fill="#7772a7"></g>
+  </g>
+    <text x="47" y="80" class="mono" font-weight="700" letter-spacing="2.8" font-size="17" fill="#cdbbff">CIUDAD DE CÓDIGO</text>
+    <text x="43" y="161" fill="#fcf4ff" font-size="77" font-weight="800" letter-spacing="-4">Thomas</text>
+    <text x="46" y="220" fill="#cdbbff" font-size="49" font-weight="760" letter-spacing="-2.3">Serrano Jácome</text>
+    <text x="48" y="266" fill="#fcf4ff" font-size="20" font-weight="650">Backend, datos y automatización</text>
+    <text x="48" y="294" fill="#bdc9df" font-size="17">Bucaramanga, Colombia</text>
+    <path d="M48 315h320" stroke="#8497b8" opacity=".45"/>
+    <text x="48" y="351" fill="#fcf4ff" font-size="20" font-weight="740">18 <tspan font-size="15" font-weight="450" fill="#bdc9df">repos públicos</tspan></text>
+    <text x="219" y="351" fill="#fcf4ff" font-size="20" font-weight="740">245 <tspan font-size="15" font-weight="450" fill="#bdc9df">commits</tspan></text>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="414" rx="23.5" fill="none" stroke="#8497b8" stroke-opacity=".4"/>
+</svg>
