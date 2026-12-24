@@ -5,6 +5,12 @@ import { pathToFileURL } from 'node:url';
 const recentDays = 30;
 const day = 86_400_000;
 const format = new Intl.NumberFormat('es-CO');
+const featuredRepositories = [
+  { slug: 'CampusTech_hub', name: 'CampusTech' },
+  { slug: 'ProyectoAcmeschool_JavaScript_Ca-izares_Serrano_Carvajal', name: 'Acme School' },
+  { slug: 'n8n-workflow', name: 'Cola Virtual' },
+  { slug: 'MatchUp-Pagina-Web-', name: 'MatchUp' },
+];
 const xml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;',
 })[char]);
@@ -35,8 +41,8 @@ async function getGitHub(path, allowEmpty = false) {
   return { data: await response.json(), links };
 }
 
-async function countCommits(repo) {
-  const base = `/repos/${encodeURIComponent(repo.owner.login)}/${encodeURIComponent(repo.name)}/commits`;
+async function countCommits(repoPath) {
+  const base = `${repoPath}/commits`;
   const first = await getGitHub(`${base}?per_page=1`, true);
   if (first.links.last) return Number(new URL(first.links.last).searchParams.get('page'));
   if (!first.links.next) return first.data.length;
@@ -52,45 +58,26 @@ async function countCommits(repo) {
 }
 
 async function collectRepositories(owner) {
-  const repos = [];
-  let path = `/users/${encodeURIComponent(owner)}/repos?type=owner&per_page=100`;
-  while (path) {
-    const page = await getGitHub(path);
-    repos.push(...page.data.filter((repo) => !repo.private && !repo.fork && repo.name.toLowerCase() !== owner.toLowerCase()));
-    path = page.links.next;
-  }
-  if (repos.length === 0) throw new Error('No se encontraron repositorios públicos de proyectos');
-
-  const metrics = [];
-  for (let offset = 0; offset < repos.length; offset += 6) {
-    metrics.push(...await Promise.all(repos.slice(offset, offset + 6).map(async (repo) => ({
-      name: repo.name,
-      commits: await countCommits(repo),
-      pushedAt: repo.pushed_at,
-    }))));
-  }
-  return metrics;
+  return Promise.all(featuredRepositories.map(async ({ slug, name }) => {
+    const path = `/repos/${encodeURIComponent(owner)}/${encodeURIComponent(slug)}`;
+    const { data: repo } = await getGitHub(path);
+    if (repo.private || repo.visibility !== 'public') throw new Error(`El repositorio ${slug} debe ser público`);
+    return { name, commits: await countCommits(path), pushedAt: repo.pushed_at };
+  }));
 }
 
 function layout(repos, now) {
-  const columns = Math.ceil(Math.sqrt(repos.length * 4));
-  const rows = Math.ceil(repos.length / columns);
   const highest = Math.max(1, ...repos.map(({ commits }) => commits));
-  const spacing = 480 / (columns + 0.6);
-  const width = Math.min(33, spacing * 0.67);
-  const depth = width * 0.36;
+  const spacing = 480 / repos.length;
+  const width = Math.min(77, spacing * 0.65);
+  const depth = width * 0.39;
   const slope = depth * 0.53;
-  const rowSpacing = Math.min(35, 96 / rows);
-  const rowShift = Math.min(17, 54 / rows);
-  const sorted = [...repos].sort((a, b) => b.commits - a.commits || a.name.localeCompare(b.name));
 
-  return sorted.map((repo, index) => {
-    const row = Math.floor(index / columns);
-    const col = index % columns;
-    const x = 444 + col * spacing + row * rowShift;
-    const y = 353 - (rows - 1 - row) * rowSpacing;
-    const height = 13 + 146 * Math.log1p(repo.commits) / Math.log1p(highest);
-    return { ...repo, x, y, width, depth, slope, height, row, col,
+  return repos.map((repo, col) => {
+    const x = 450 + col * spacing;
+    const y = 344;
+    const height = 20 + 147 * Math.log1p(repo.commits) / Math.log1p(highest);
+    return { ...repo, x, y, width, depth, slope, height, col,
       active: repo.commits > 0 && Date.parse(repo.pushedAt) >= now - recentDays * day };
   });
 }
@@ -100,10 +87,10 @@ function building(tower, palette, index) {
   const top = y - height;
   const end = x + width;
   const windows = [];
-  const windowWidth = width * 0.17;
-  for (let floor = 9; floor < height - 5; floor += 12) {
-    for (const position of [0.19, 0.57]) {
-      windows.push(`<rect x="${x + width * position}" y="${top + floor}" width="${windowWidth}" height="4" rx="1"/>`);
+  const windowWidth = width * 0.13;
+  for (let floor = 11; floor < height - 7; floor += 14) {
+    for (const position of [0.17, 0.43, 0.69]) {
+      windows.push(`<rect x="${x + width * position}" y="${top + floor}" width="${windowWidth}" height="5" rx="1.3"/>`);
     }
   }
   return `<g><title>${xml(tower.name)} · ${tower.commits} commits${active ? ' · actividad reciente' : ''}</title>
@@ -111,6 +98,7 @@ function building(tower, palette, index) {
     <path d="M${end} ${top}l${depth} ${-slope}v${height}l${-depth} ${slope}Z" fill="${palette.side}"/>
     <path d="M${x} ${top}l${depth} ${-slope}h${width}l${-depth} ${slope}Z" fill="${active ? palette.litRoof : palette.roof}"/>
     <g ${active ? `class="windows" style="animation-delay:${(index % 7) * -0.59}s"` : ''} fill="${active ? palette.light : palette.window}">${windows.join('')}</g>
+    <text x="${x + width / 2}" y="${y + 23}" text-anchor="middle" fill="${palette.text}" font-size="14" font-weight="700">${xml(tower.name)}</text>
   </g>`;
 }
 
@@ -125,7 +113,7 @@ export function renderCity(repos, now, scene) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="415" viewBox="0 0 1040 415" role="img" aria-labelledby="titulo descripcion">
   <title id="titulo">Thomas Serrano Jácome · Ciudad de código</title>
-  <desc id="descripcion">${repos.length} edificios para ${repos.length} repositorios públicos. La altura refleja los commits de la rama predeterminada, y ${active} edificios tienen actividad en los últimos ${recentDays} días.</desc>
+  <desc id="descripcion">${repos.length} edificios para los proyectos seleccionados: ${xml(repos.map(({ name }) => name).join(', '))}. La altura refleja los commits de la rama predeterminada, y ${active} edificios tienen actividad en los últimos ${recentDays} días.</desc>
   <defs>
     <clipPath id="border"><rect width="1040" height="415" rx="24"/></clipPath>
     <linearGradient id="sky" x1="0" x2="1" y2="1"><stop stop-color="${p.sky}"/><stop offset="1" stop-color="${p.horizon}"/></linearGradient>
@@ -156,7 +144,7 @@ export function renderCity(repos, now, scene) {
     <text x="48" y="266" fill="${p.text}" font-size="20" font-weight="650">Backend, datos y automatización</text>
     <text x="48" y="294" fill="${p.muted}" font-size="17">Bucaramanga, Colombia</text>
     <path d="M48 315h320" stroke="${p.grid}" opacity=".45"/>
-    <text x="48" y="351" fill="${p.text}" font-size="20" font-weight="740">${format.format(repos.length)} <tspan font-size="15" font-weight="450" fill="${p.muted}">repos públicos</tspan></text>
+    <text x="48" y="351" fill="${p.text}" font-size="20" font-weight="740">${format.format(repos.length)} <tspan font-size="15" font-weight="450" fill="${p.muted}">proyectos</tspan></text>
     <text x="219" y="351" fill="${p.text}" font-size="20" font-weight="740">${format.format(total)} <tspan font-size="15" font-weight="450" fill="${p.muted}">commits</tspan></text>
   </g>
   <rect x=".5" y=".5" width="1039" height="414" rx="23.5" fill="none" stroke="${p.grid}" stroke-opacity=".4"/>
@@ -180,9 +168,9 @@ function cuboid(x, y, z, width, depth, height) {
 export function renderModel(repos, now) {
   const towers = layout(repos, now);
   const width = Math.max(...towers.map((tower) => tower.col)) * 10 + 13;
-  const depth = Math.max(...towers.map((tower) => tower.row)) * 11 + 12;
+  const depth = 12;
   const blocks = [cuboid(0, 0, 0, width, depth, 1.5),
-    ...towers.map(({ row, col, height }) => cuboid(3 + col * 10, 3 + row * 11, 1.5, 7, 6, height / 5))];
+    ...towers.map(({ col, height }) => cuboid(3 + col * 10, 3, 1.5, 7, 6, height / 5))];
   return `solid ciudad_de_codigo\n${blocks.join('\n')}\nendsolid ciudad_de_codigo\n`;
 }
 
@@ -197,5 +185,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     ...Object.keys(palettes).map((scene) => writeFile(join(folder, `ciudad-${scene}.svg`), renderCity(repos, now, scene))),
     writeFile(join(folder, 'ciudad.stl'), renderModel(repos, now)),
   ]);
-  console.log(`Ciudad generada con ${repos.length} repositorios públicos.`);
+  console.log(`Ciudad generada con ${repos.length} proyectos seleccionados.`);
 }

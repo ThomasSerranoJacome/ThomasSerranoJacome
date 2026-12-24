@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="172" viewBox="0 0 438 172" role="img" aria-labelledby="title description">
+  <title id="title">Cola Virtual</title><desc id="description">Flujo de un turno registrado, en espera y atendido.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#101325"/><stop offset="1" stop-color="#3b2a3a"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffd1a3" stroke-opacity=".10"/></pattern>
+    <clipPath id="clip"><rect width="438" height="172" rx="18"/></clipPath>
+    <style>
+      text{font-family:system-ui, 'Segoe UI', sans-serif}.mono{font-family:'Cascadia Mono', Consolas, monospace}
+      .pulse{animation:pulse 4.8s ease-in-out infinite}.late{animation-delay:-2.4s}
+      .trace{animation:trace 2.8s linear infinite}
+      @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+      @keyframes trace{to{stroke-dashoffset:-36}}
+      @media(prefers-reduced-motion:reduce){.pulse,.trace{animation:none}.motion{display:none}}
+      
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="438" height="172" fill="url(#back)"/>
+    <rect width="438" height="172" fill="url(#grid)"/>
+    <text x="34" y="41" class="mono" font-size="12" font-weight="700" letter-spacing="2" fill="#ffd1a3">GESTIÓN DE TURNOS</text>
+    <text x="32" y="80" fill="#f8f6ff" font-size="34" font-weight="790" letter-spacing="-1.1">Cola Virtual</text><path class="trace" d="M76 120H358" stroke="#ffd1a3" stroke-dasharray="6 12" stroke-opacity=".55"/>
+      <g fill="#30273b" stroke="#ffd1a3"><circle cx="77" cy="120" r="16"/><circle cx="215" cy="120" r="16"/><circle cx="352" cy="120" r="16"/></g>
+      <path d="M70 120h14m-7-7v14m136-13v7l4 3m128-5 5 5 8-9" fill="none" stroke="#ffd1a3" stroke-width="2" stroke-linecap="round"/>
+      <g text-anchor="middle" fill="#ffe6cf" font-size="11"><text x="77" y="153">Registro</text><text x="215" y="153">Espera</text><text x="352" y="153">Atención</text></g>
+  </g>
+  <rect x=".5" y=".5" width="437" height="171" rx="17.5" fill="none" stroke="#ffd1a3" stroke-opacity=".48"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="288" viewBox="0 0 1040 288" role="img" aria-labelledby="title description">
+  <title id="title">Campus Pulse</title><desc id="description">Una vista conceptual de espacios, reservas y recursos en el proyecto de la hackatón de Campuslands.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#101325"/><stop offset="1" stop-color="#2c2149"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c6b3ff" stroke-opacity=".10"/></pattern>
+    <clipPath id="clip"><rect width="1040" height="288" rx="18"/></clipPath>
+    <style>
+      text{font-family:system-ui, 'Segoe UI', sans-serif}.mono{font-family:'Cascadia Mono', Consolas, monospace}
+      .pulse{animation:pulse 4.8s ease-in-out infinite}.late{animation-delay:-2.4s}
+      .trace{animation:trace 2.8s linear infinite}
+      @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+      @keyframes trace{to{stroke-dashoffset:-36}}
+      @media(prefers-reduced-motion:reduce){.pulse,.trace{animation:none}.motion{display:none}}
+      
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1040" height="288" fill="url(#back)"/>
+    <rect width="1040" height="288" fill="url(#grid)"/>
+    <path d="M534 0h506v288H491Z" fill="#221c3e" opacity=".7"/>
+    <text x="49" y="66" class="mono" fill="#bdf5e4" font-size="16" letter-spacing="2.6">HACKATÓN CAMPUSLANDS</text>
+    <text x="44" y="143" fill="#f9f5ff" font-size="73" font-weight="810" letter-spacing="-3.6">Campus Pulse</text>
+    <text x="51" y="193" fill="#e1d6fb" font-size="23">Espacios, reservas y recursos</text>
+    <path d="M51 215h417" stroke="#c6b3ff" stroke-opacity=".35"/>
+    <text x="51" y="245" fill="#bdf5e4" font-size="16" font-weight="650">Datos y pruebas · Aporte al equipo</text>
+    <path class="trace" d="M673 70v51h125m-125 92v-92m125 0h107v53" fill="none" stroke="#bca8e9" stroke-width="2" stroke-dasharray="6 12"/>
+    <g fill="#251d41" stroke="#bda7fa" stroke-width="1.5">
+      <rect x="563" y="47" width="148" height="47" rx="10"/>
+      <rect x="563" y="190" width="148" height="47" rx="10"/>
+      <rect x="795" y="89" width="168" height="75" rx="13"/>
+    </g>
+    <rect class="pulse" x="795" y="89" width="168" height="75" rx="13" fill="#a695ff" opacity=".45"/>
+    <rect x="803" y="97" width="152" height="59" rx="9" fill="#332456"/>
+    <g text-anchor="middle" fill="#f4edff" font-size="16" font-weight="690"><text x="637" y="76">Espacios</text><text x="637" y="219">Recursos</text><text x="879" y="131">Reservas</text></g>
+    <g fill="#a2ffd9"><circle class="pulse late" cx="673" cy="121" r="5"/><circle class="pulse" cx="905" cy="174" r="5"/></g>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="287" rx="17.5" fill="none" stroke="#c6b3ff" stroke-opacity=".48"/>
+</svg>

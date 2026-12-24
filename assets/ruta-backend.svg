@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="198" viewBox="0 0 1040 198" role="img" aria-labelledby="title description">
+  <title id="title">Mi camino hacia el backend</title><desc id="description">De Python y Java a interfaces, modelado SQL, Spring Boot y automatización.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#101325"/><stop offset="1" stop-color="#172e3c"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8ef3d6" stroke-opacity=".10"/></pattern>
+    <clipPath id="clip"><rect width="1040" height="198" rx="18"/></clipPath>
+    <style>
+      text{font-family:system-ui, 'Segoe UI', sans-serif}.mono{font-family:'Cascadia Mono', Consolas, monospace}
+      .pulse{animation:pulse 4.8s ease-in-out infinite}.late{animation-delay:-2.4s}
+      .trace{animation:trace 2.8s linear infinite}
+      @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+      @keyframes trace{to{stroke-dashoffset:-36}}
+      @media(prefers-reduced-motion:reduce){.pulse,.trace{animation:none}.motion{display:none}}
+      
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1040" height="198" fill="url(#back)"/>
+    <rect width="1040" height="198" fill="url(#grid)"/>
+    <text x="47" y="48" class="mono" fill="#98f1d9" font-size="16" font-weight="700" letter-spacing="2.4">RUTA DE APRENDIZAJE</text>
+    <path d="M87 106H947" fill="none" stroke="#8ef3d6" stroke-opacity=".40" stroke-width="2"/>
+    <path class="trace" d="M87 106H947" fill="none" stroke="#8ef3d6" stroke-dasharray="6 12" stroke-width="2"/>
+    <g fill="#203443" stroke="#8ef3d6" stroke-width="2"><circle cx="130" cy="106" r="9"/><circle cx="385" cy="106" r="9"/><circle cx="636" cy="106" r="9"/><circle cx="886" cy="106" r="9"/></g>
+    <circle class="pulse" cx="886" cy="106" r="5" fill="#8ef3d6"/>
+    <g text-anchor="middle" fill="#f0f8ff" font-weight="710" font-size="19"><text x="130" y="141">Fundamentos</text><text x="385" y="141">Interfaces</text><text x="636" y="141">Datos</text><text x="886" y="141">Backend</text></g>
+    <g text-anchor="middle" fill="#b9d1e1" font-size="15"><text x="130" y="164">Python · Java</text><text x="385" y="164">HTML · CSS · JavaScript</text><text x="636" y="164">SQL · MySQL · PostgreSQL</text><text x="886" y="164">Spring Boot · n8n</text></g>
+  </g>
+  <rect x=".5" y=".5" width="1039" height="197" rx="17.5" fill="none" stroke="#8ef3d6" stroke-opacity=".48"/>
+</svg>
